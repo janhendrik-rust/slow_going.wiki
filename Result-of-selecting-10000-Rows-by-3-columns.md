@@ -1,7 +1,7 @@
 When I profile the following Ecto query:
 
 ```elxir
-from(f in FloatsTest, select [f.float_one,f.float_two,f.float_three,f.float_four,f.float_five,f.float_six,f.float_seven,f.float_eight,f.float_nine,f.int_one,f.int_two,f.int_three], limit: 10000) |> Repo.all()
+from(f in FloatsTest, select [f.float_one,f.float_two,f.float_three], limit: 10000) |> Repo.all()
 ```
 
 I get the following results:
